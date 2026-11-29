@@ -1,0 +1,104 @@
+.habit-header {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgb(247 248 243 / 88%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgb(227 233 225 / 80%);
+}
+
+.habit-header-inner {
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.habit-header .brand-logo {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0;
+  text-decoration: none;
+  font: 800 22px / 1 var(--font-display, 'Inter', sans-serif);
+  letter-spacing: -0.9px;
+  color: #1d3026;
+  transition: opacity 0.2s ease;
+  padding-left: -50px;  
+}
+
+.habit-header .brand-logo:hover {
+  opacity: 0.85;
+}
+
+.habit-header .brand-mark {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #9bbd52;
+  box-shadow: 0 0 0 4px #e6f0d5;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.habit-header .brand-period {
+  display: inline-block;
+  color: var(--color-primary, #285d4b);
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 25px;
+  line-height: 1;
+  margin-left: 1px;
+}
+
+.habit-header .back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  text-decoration: none;
+  font: 600 13px / 1 var(--font-display, 'Inter', sans-serif);
+  color: #68766d;
+  transition: color 0.2s ease;
+}
+
+.habit-header .back-link svg {
+  color: #849087;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.habit-header .back-link:hover {
+  color: var(--color-primary, #285d4b);
+  background: transparent;
+}
+
+.habit-header .back-link:hover svg {
+  color: var(--color-primary, #285d4b);
+  transform: translateX(-3px);
+}
+
+@media (max-width: 600px) {
+  .habit-header {
+    height: 68px;
+  }
+
+  .habit-header-inner {
+    padding: 0 18px;
+  }
+
+  .habit-header .back-link {
+    font-size: 12px;
+  }
+}

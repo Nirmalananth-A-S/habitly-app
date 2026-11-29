@@ -1,0 +1,120 @@
+/* Habit Cards List */
+.habit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.habit-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border: 1px solid #e6ece1;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.habit-row:hover {
+  transform: translateY(-2px);
+  border-color: #cfe0c2;
+  box-shadow: 0 10px 26px rgb(40 65 47 / 6%);
+}
+
+.habit-checkbox {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  border: 1.5px solid #cfd9ca;
+  background: #ffffff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #557d3d;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.habit-row.is-done .habit-checkbox {
+  background: #e6f0d5;
+  border-color: #9bbd52;
+}
+
+.habit-info {
+  flex: 1;
+}
+
+.habit-info h3 {
+  font: 700 14.5px var(--font-display, 'Inter', sans-serif);
+  color: #1d3026;
+}
+
+.habit-row.is-done .habit-info h3 {
+  text-decoration: line-through;
+  color: #849087;
+}
+
+.habit-info span {
+  display: block;
+  font-size: 11.5px;
+  color: #8b978e;
+  margin-top: 2px;
+}
+
+.habit-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.habit-streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #7c6334;
+  background: #f7f1e5;
+  padding: 4px 10px;
+  border-radius: 99px;
+}
+
+.habit-status {
+  font-size: 11px;
+  font-weight: 800;
+  color: #849087;
+}
+
+.habit-row.is-done .habit-status {
+  color: #557d3d;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  background: #ffffff;
+  border: 1px dashed #d5dfd0;
+  border-radius: 16px;
+  color: #68766d;
+  font-size: 13.5px;
+}
+
+.empty-state button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border-radius: 99px;
+  border: 1px solid #d5dfd0;
+  background: #f7f8f3;
+  font: 700 12px var(--font-display, 'Inter', sans-serif);
+  color: var(--color-primary, #285d4b);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.empty-state button:hover {
+  background: #edf3e4;
+}

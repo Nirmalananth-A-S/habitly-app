@@ -1,0 +1,139 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 82px; /* Matches .site-header height */
+}
+
+.main-header{
+    --nav-bg: white;
+    --nav-text: black;
+    --nav-muted: black;
+    --nav-border: grey;
+    --nav-hover: olive;
+
+    position: relative;
+    z-index: 1000;
+    width: 100%;
+
+    background-color: var(--nav-bg);
+    color: var(--nav-text);
+
+    border-bottom: 1px solid var(--nav-border);
+
+    font-family: 'DM Sans', sans-serif;
+}
+
+.main-header__inner{
+    width: min(1440px, calc(100% - 96px));
+    min-height: 82px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr auto 1fr;
+
+    align-items: center;
+}
+
+.brand-logo{
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    text-decoration: none;
+
+    width: fit-content;
+
+    gap: 3px;
+}
+
+.brand-name{
+    color: var(--nav-text);
+
+    font-size: 16px;
+    font-weight: 700;
+
+    letter-spacing: 0.04em;
+
+    line-height: 1.2;
+
+    text-transform: lowercase;
+}
+
+.navbar{
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: clamp(20px, 2.2vw, 34px);
+}
+
+.nav-links{
+    position: relative;
+
+    color: var(--nav-muted);
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    letter-spacing: 0.17em;
+
+    text-transform: uppercase;
+
+    transition: color 0.3s ease;
+}
+
+.nav-links:hover{
+    color: var(--nav-hover);
+}
+
+.nav-btn{
+    justify-self: end;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 16px;
+
+    padding: 13px 19px;
+
+    border: 1px solid #484848;
+
+    color: var(--nav-text);
+
+    text-decoration: none;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    letter-spacing: 0.12em;
+
+    text-transform: uppercase;
+
+    transition: all 0.3s ease;
+}
+
+.nav-btn span{
+    font-size: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+.nav-btn:hover{
+    background-color: var(--nav-text);
+
+    color: var(--nav-bg);
+
+    border-color: var(--nav-text);
+}
+
+.nav-btn:hover span{
+    transform: translate(3px, -3px);
+}

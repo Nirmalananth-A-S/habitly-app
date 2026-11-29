@@ -1,0 +1,147 @@
+/* Search, Filter & Sort Toolbar */
+.habits-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+/* Search Input */
+.search-box {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  max-width: 380px;
+}
+
+.search-box .search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #849087;
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 11px 36px 11px 40px;
+  background: #ffffff;
+  border: 1px solid #dfe6da;
+  border-radius: 12px;
+  font: 500 13px var(--font-display, 'Inter', sans-serif);
+  color: #1d3026;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-box input::placeholder {
+  color: #93a098;
+}
+
+.search-box input:focus {
+  border-color: var(--color-primary, #285d4b);
+  box-shadow: 0 0 0 3px rgb(40 93 75 / 10%);
+}
+
+.clear-search-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #f0f3ec;
+  border: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #5d6c63;
+  cursor: pointer;
+}
+
+.clear-search-btn:hover {
+  background: #e2e8dd;
+  color: #1d3026;
+}
+
+/* Filter & Sort Wrapper */
+.toolbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.control-icon {
+  color: #7c8980;
+  flex-shrink: 0;
+}
+
+/* Filter Pills */
+.filter-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px 4px 12px;
+  background: #ffffff;
+  border: 1px solid #dfe6da;
+  border-radius: 12px;
+}
+
+.filter-pill {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font: 600 12px var(--font-display, 'Inter', sans-serif);
+  color: #68766d;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-pill:hover {
+  color: #1d3026;
+  background: #f3f6ed;
+}
+
+.filter-pill.is-active {
+  background: var(--color-primary, #285d4b);
+  color: #ffffff;
+}
+
+/* Sort Dropdown */
+.sort-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  height: 38px;
+  background: #ffffff;
+  border: 1px solid #dfe6da;
+  border-radius: 12px;
+}
+
+.sort-box select {
+  border: none;
+  background: transparent;
+  font: 600 12px var(--font-display, 'Inter', sans-serif);
+  color: #2f3f35;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Mobile Layout */
+@media (max-width: 680px) {
+  .search-box {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .toolbar-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
