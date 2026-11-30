@@ -1,6 +1,6 @@
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 82px; /* Matches .site-header height */
+  scroll-padding-top: 82px; 
 }
 
 .main-header{

@@ -146,7 +146,6 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Bottom Divider */}
       <div className="container hero-bottom">
         <span>MAKE ROOM FOR WHAT MATTERS</span>
         <div className="hero-bottom-line" />

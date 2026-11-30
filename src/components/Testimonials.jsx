@@ -4,7 +4,6 @@ import '../styles/Testimonials.css';
 import { testimonials } from '../data/testimonials';
 
 const Testimonials = () => {
-  // Duplicate items to create a seamless infinite scroll loop
   const scrollingTestimonials = [...testimonials, ...testimonials];
 
   return (
@@ -24,7 +23,6 @@ const Testimonials = () => {
         </div>
       </div>
 
-      {/* Infinite Scrolling Marquee */}
       <div className="testimonial-marquee">
         <div className="testimonial-track">
           {scrollingTestimonials.map((item, index) => (

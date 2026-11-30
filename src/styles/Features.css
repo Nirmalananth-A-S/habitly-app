@@ -134,7 +134,6 @@
   width: 55px;
 }
 
-/* Responsive Breakpoints */
 @media (max-width: 960px) {
   .feature-grid {
     grid-template-columns: repeat(2, 1fr);

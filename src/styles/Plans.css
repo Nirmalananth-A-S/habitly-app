@@ -1,78 +1,3 @@
-/* .plan-section{
-    background-color: #fff;
-}
-
-.plan-heading{
-    text-align: center;
-    margin-inline: auto;
-}
-
-.plan-heading h1{
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: #333;
-}
-
-.plan-heading p{
-    font-size: 1.2rem;
-    color: #666;
-    margin-top: 0.5rem;
-}
-
-.plan-heading h1 span{
-    color: #007bff;
-}
-
-.plan-heading p span{
-    color: #007bff;
-}   
-
-.plan-grid{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2rem;
-    margin-top: 53px;
-    align-items: stretch;
-}
-
-.plan-card{
-    position: relative;
-    border: 1px solid #ddd;
-    border-radius: 18px;
-    padding: 29px 28px 24px;
-    display: flex;
-    flex-direction: column;
-    background: #fff;
-    font-size: 15px;
-    color: #333;
-    margin-top: 5px;
-}
-
-.plan-card h3{
-    font: 800 1.5rem var(--font-display);
-}
-
-.plan-features{
-    display: grid;
-    gap: 14px;
-    padding: 24px 0 28px;
-    flex: 1;
-}
-
-.plan-price{
-    font: 800 2.5rem var(--font-display);
-    letter-spacing: -2px;
-    margin: 25px 0 21px;
-}
-
-.plan-features li{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 1rem;
-    color: #090a03;
-} */
-
 .plan-section {
   padding: 112px 0;
   background: #ffffff;
@@ -86,7 +11,6 @@
   padding: 0 24px;
 }
 
-/* Heading */
 .plan-heading {
   text-align: center;
   max-width: 560px;
@@ -114,7 +38,6 @@
   color: #1d3026;
 }
 
-/* Pricing Grid */
 .plan-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -123,7 +46,6 @@
   margin-top: 60px;
 }
 
-/* Individual Plan Card */
 .plan-card {
   position: relative;
   display: flex;
@@ -156,7 +78,6 @@
   border-bottom: 1px solid #e6ece1;
 }
 
-/* Feature List */
 .plan-features {
   list-style: none;
   display: flex;
@@ -189,7 +110,6 @@
   color: #557d3d;
 }
 
-/* CTA Button */
 .plan-button {
   width: 100%;
   padding: 14px 20px;
@@ -208,7 +128,6 @@
   color: #ffffff;
 }
 
-/* Highlighted Middle Card (Standard Plan) */
 .plan-card:nth-child(2) {
   background: var(--color-primary, #285d4b);
   border-color: var(--color-primary, #285d4b);
@@ -265,7 +184,6 @@
   border-color: #add062;
 }
 
-/* Footer Note */
 .plan-footer {
   text-align: center;
   margin-top: 48px;
@@ -284,7 +202,6 @@
   color: #536359;
 }
 
-/* Responsive Breakpoints */
 @media (max-width: 960px) {
   .plan-grid {
     grid-template-columns: 1fr;

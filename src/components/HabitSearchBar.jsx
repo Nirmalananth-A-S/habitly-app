@@ -12,7 +12,6 @@ const HabitSearchBar = ({
 }) => {
   return (
     <div className="habits-toolbar">
-      {/* Search Box */}
       <div className="search-box">
         <Search size={16} className="search-icon" />
         <input
@@ -32,8 +31,6 @@ const HabitSearchBar = ({
           </button>
         )}
       </div>
-
-      {/* Filter & Sort Controls */}
       <div className="toolbar-controls">
         <div className="filter-group" role="group" aria-label="Filter habits">
           <SlidersHorizontal size={14} className="control-icon" />
